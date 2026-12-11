@@ -7,8 +7,6 @@
     <p class="reading-time">Estimated study time: {{ partial "format-study-time.html" (dict "minutes" $study.minutes "style" "short" "studyDayMinutes" 1440) }}</p>
   </header>
 
-  {{ with .Params.playlist }}{{ partial "playlist.html" . }}{{ end }}
-
   <details open class="toc-details">
     <summary>Table of contents</summary>
     {{ .TableOfContents }}

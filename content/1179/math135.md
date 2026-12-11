@@ -1,7 +1,6 @@
 ---
 title: "MATH 135: Algebra for Honours Mathematics"
 subjects: "MATH"
-playlist: "PLBz729PBsuKI"
 ---
 
 # Chapter 1: Introduction to Proof Methods
